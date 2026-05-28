@@ -18,4 +18,4 @@ Coveo Search Analyzer
   No data is shared with or transmitted to any third party.
 
   ## Contact
-  For questions, contact: [your email]
+  For questions, contact: rvundavalli@coveo.com
